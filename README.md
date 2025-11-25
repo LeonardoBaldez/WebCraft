@@ -1,17 +1,15 @@
-# Projeto: Tech Solutions (Trabalho Final)
+# Projeto: WebCraft
 
-[cite_start]Este é o projeto final da disciplina de Desenvolvimento de Aplicação Web (CC2N). 
-Trata-se de um site comercial para a "Tech Solutions", uma empresa fictícia que vende soluções de software web.
+Este é o projeto final da disciplina de Desenvolvimento de Aplicação Web (CC2N). 
+Trata-se de um site comercial para a "WebCraft", uma empresa fictícia que vende soluções de software web.
 
-## [cite_start]1. Descrição do Produto/Serviço [cite: 50]
-
-A Tech Solutions oferece desenvolvimento de software sob medida, incluindo:
+A WebCraft oferece desenvolvimento de software sob medida, incluindo:
 * Desenvolvimento de E-commerce
 * Criação de Landing Pages Otimizadas
 * Desenvolvimento de Sistemas Web (SaaS)
 * Consultoria em DevOps
 
-## [cite_start]2. Tecnologias Utilizadas [cite: 51]
+## Tecnologias Utilizadas:
 
 * [cite_start]**HTML5 Semântico** [cite: 39]
 * **CSS3** (Estilização)
