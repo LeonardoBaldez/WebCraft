@@ -11,23 +11,22 @@ A WebCraft oferece desenvolvimento de software sob medida, incluindo:
 
 ## Tecnologias Utilizadas:
 
-* [cite_start]**HTML5 Semântico** [cite: 39]
+* **HTML5 Semântico** 
 * **CSS3** (Estilização)
-* [cite_start]**JavaScript (ES6+)**  (Para interatividade e validação de formulários)
-* [cite_start]**React (v18+)** [cite: 44] (Biblioteca principal para a interface do usuário)
+* **JavaScript (ES6+)**  (Para interatividade e validação de formulários)
+* **React (v18+)** (Biblioteca principal para a interface do usuário)
 * **React Router DOM** (Para navegação e gerenciamento de rotas)
-* [cite_start]**Bootstrap (v5+)** [cite: 45] [cite_start](Framework CSS para design responsivo  e componentes)
+* **Bootstrap (v5+)** (Framework CSS para design responsivo  e componentes)
 * **Vite** (Build tool)
 
-## [cite_start]3. Integrantes do Grupo [cite: 53]
+## 3. Integrantes do Grupo
 
-* [Nome do Integrante 1]
-* [Nome do Integrante 2]
-* [Nome do Integrante 3]
-* [Nome do Integrante 4]
-* [Nome do Integrante 5]
+* [Leonardo Baldez]
+* [Jefferson Vilaça]
+* [Sammuel Rabelo Lara]
+* [Natasha Popoff]
 
-## [cite_start]4. Instruções para Execução Local [cite: 52]
+## 4. Instruções para Execução Local
 
 1.  Clone este repositório:
     ```bash
