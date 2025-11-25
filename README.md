@@ -21,10 +21,10 @@ A WebCraft oferece desenvolvimento de software sob medida, incluindo:
 
 ## 3. Integrantes do Grupo
 
-* [Leonardo Baldez]
+* [Leonardo Baldez Gomes da Silva]
 * [Jefferson Vilaça]
-* [Sammuel Rabelo Lara]
-* [Natasha Popoff]
+* [Sammuel Augusto Rabelo Lara]
+* [Natasha Popoff Oliveira César]
 
 ## 4. Instruções para Execução Local
 
